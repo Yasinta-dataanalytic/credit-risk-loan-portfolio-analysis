@@ -13,17 +13,19 @@ A bank's loan book grows only as fast as its credit quality allows. Risk and mon
 2. What are the PAR30, PAR90 and NPL ratio today, and how have they moved month by month?
 
 **Where does risk come from?**
+
 3. Which products, regions, branches and borrower segments (income, DTI, credit score, employment) have the highest default rates?
 4. Which origination vintages perform worst, and how quickly do loans deteriorate after disbursement (months on book)?
 5. How do loans move between delinquency buckets (Current, 1-29, 30-59, 60-89, 90+ days)?
 
 **Recoveries and losses**
+
 6. How much is recovered after default, and how does recovery differ by collateral type and recovery method?
 7. What is the illustrative expected loss (PD x LGD x EAD), and how does it change under Optimistic, Base and Conservative scenarios?
 
 **Decisions**
-8. Does loan pricing reflect risk? Where should the bank tighten credit policy?
 
+8. Does loan pricing reflect risk? Where should the bank tighten credit policy?
 ## Data
 Synthetic relational dataset (no real bank or customer): 12,500 customers, 23,826 applications, 17,804 loans, 257,549 repayments, 1,964 recoveries, 30 branches, 296,100 monthly snapshots. Raw files are in [`data/`](data); documentation (dictionary, ERD, glossary, validation) is in `docs/`.
 
