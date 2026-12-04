@@ -1,0 +1,361 @@
+Table_Name,Key_Column,Key_Value,Column_Name,Issue_Type,Original_Value,Modified_Value
+customers,Customer_ID,CUST002382,Occupation,Inconsistent text casing,Mechanic,mechanic
+customers,Customer_ID,CUST006152,Occupation,Inconsistent text casing,Pharmacy Owner,pharmacy owner
+customers,Customer_ID,CUST009833,Occupation,Inconsistent text casing,Procurement Officer,procurement officer
+customers,Customer_ID,CUST002191,Occupation,Inconsistent text casing,Civil Servant,civil servant
+customers,Customer_ID,CUST000120,Occupation,Inconsistent text casing,IT Officer,it officer
+customers,Customer_ID,CUST012066,Occupation,Inconsistent text casing,Driver,driver
+customers,Customer_ID,CUST005517,Occupation,Inconsistent text casing,Field Officer,field officer
+customers,Customer_ID,CUST002302,Occupation,Inconsistent text casing,Pharmacy Owner,pharmacy owner
+customers,Customer_ID,CUST003420,Occupation,Inconsistent text casing,Administrator,administrator
+customers,Customer_ID,CUST009417,Occupation,Inconsistent text casing,Administrator,administrator
+customers,Customer_ID,CUST003424,Occupation,Inconsistent text casing,Procurement Officer,procurement officer
+customers,Customer_ID,CUST002389,Occupation,Inconsistent text casing,Transport Operator,transport operator
+customers,Customer_ID,CUST011958,Occupation,Inconsistent text casing,Police Officer,police officer
+customers,Customer_ID,CUST007400,Occupation,Inconsistent text casing,Coffee Farmer,coffee farmer
+customers,Customer_ID,CUST003527,Occupation,Inconsistent text casing,Retail Shop Owner,retail shop owner
+customers,Customer_ID,CUST003297,Occupation,Inconsistent text casing,Nurse,nurse
+customers,Customer_ID,CUST009852,Occupation,Inconsistent text casing,Trader,trader
+customers,Customer_ID,CUST010525,Occupation,Inconsistent text casing,Bank Officer,bank officer
+customers,Customer_ID,CUST008283,Occupation,Inconsistent text casing,Freelance Consultant,freelance consultant
+customers,Customer_ID,CUST004992,Occupation,Inconsistent text casing,Engineer,engineer
+customers,Customer_ID,CUST001756,Occupation,Inconsistent text casing,Procurement Officer,procurement officer
+customers,Customer_ID,CUST012491,Occupation,Inconsistent text casing,Crop Farmer,crop farmer
+customers,Customer_ID,CUST008510,Occupation,Inconsistent text casing,Project Officer,project officer
+customers,Customer_ID,CUST004347,Occupation,Inconsistent text casing,Field Officer,field officer
+customers,Customer_ID,CUST004473,Occupation,Inconsistent text casing,Pharmacy Owner,pharmacy owner
+customers,Customer_ID,CUST002055,Occupation,Inconsistent text casing,Crop Farmer,crop farmer
+customers,Customer_ID,CUST002150,Occupation,Inconsistent text casing,Field Officer,field officer
+customers,Customer_ID,CUST008534,Occupation,Inconsistent text casing,Freelance Consultant,freelance consultant
+customers,Customer_ID,CUST008068,Occupation,Inconsistent text casing,Coffee Farmer,coffee farmer
+customers,Customer_ID,CUST012211,Occupation,Inconsistent text casing,Tailor,tailor
+customers,Customer_ID,CUST008025,Occupation,Inconsistent text casing,Restaurant Owner,restaurant owner
+customers,Customer_ID,CUST007794,Occupation,Inconsistent text casing,Teacher,teacher
+customers,Customer_ID,CUST011167,Occupation,Inconsistent text casing,Teacher,teacher
+customers,Customer_ID,CUST002295,Occupation,Inconsistent text casing,Tailor,tailor
+customers,Customer_ID,CUST012494,Occupation,Inconsistent text casing,Transport Operator,transport operator
+customers,Customer_ID,CUST012492,Occupation,Inconsistent text casing,Electrician,electrician
+customers,Customer_ID,CUST012103,Occupation,Inconsistent text casing,Lecturer,lecturer
+customers,Customer_ID,CUST007581,Occupation,Inconsistent text casing,Pharmacy Owner,pharmacy owner
+customers,Customer_ID,CUST007818,Occupation,Inconsistent text casing,Police Officer,police officer
+customers,Customer_ID,CUST007605,Occupation,Inconsistent text casing,Electrician,electrician
+customers,Customer_ID,CUST002523,Occupation,Inconsistent text casing,Wholesaler,wholesaler
+customers,Customer_ID,CUST002638,Occupation,Inconsistent text casing,Electrician,electrician
+customers,Customer_ID,CUST008945,Occupation,Inconsistent text casing,Livestock Keeper,livestock keeper
+customers,Customer_ID,CUST002953,Occupation,Inconsistent text casing,Trader,trader
+customers,Customer_ID,CUST002814,Occupation,Inconsistent text casing,Trader,trader
+customers,Customer_ID,CUST010686,Occupation,Inconsistent text casing,Tailor,tailor
+customers,Customer_ID,CUST012210,Occupation,Inconsistent text casing,Technician,technician
+customers,Customer_ID,CUST002078,Occupation,Inconsistent text casing,Accountant,accountant
+customers,Customer_ID,CUST010928,Occupation,Inconsistent text casing,Tailor,tailor
+customers,Customer_ID,CUST004352,Occupation,Inconsistent text casing,Teacher,teacher
+customers,Customer_ID,CUST000415,Occupation,Inconsistent text casing,Freelance Consultant,freelance consultant
+customers,Customer_ID,CUST010788,Occupation,Inconsistent text casing,Nurse,nurse
+customers,Customer_ID,CUST011514,Occupation,Inconsistent text casing,Bank Officer,bank officer
+customers,Customer_ID,CUST001677,Occupation,Inconsistent text casing,Administrator,administrator
+customers,Customer_ID,CUST011800,Occupation,Inconsistent text casing,Nurse,nurse
+customers,Customer_ID,CUST003658,Occupation,Inconsistent text casing,Transport Operator,transport operator
+customers,Customer_ID,CUST010586,Occupation,Inconsistent text casing,Teacher,teacher
+customers,Customer_ID,CUST000949,Occupation,Inconsistent text casing,Wholesaler,wholesaler
+customers,Customer_ID,CUST000102,Occupation,Inconsistent text casing,Transport Company Owner,transport company owner
+customers,Customer_ID,CUST008263,Occupation,Inconsistent text casing,Tailor,tailor
+customers,Customer_ID,CUST011925,Occupation,Trailing whitespace,Bank Officer,Bank Officer 
+customers,Customer_ID,CUST002148,Occupation,Trailing whitespace,Police Officer,Police Officer 
+customers,Customer_ID,CUST012422,Occupation,Trailing whitespace,Sales Executive,Sales Executive 
+customers,Customer_ID,CUST000955,Occupation,Trailing whitespace,Electrician,Electrician 
+customers,Customer_ID,CUST010502,Occupation,Trailing whitespace,IT Officer,IT Officer 
+customers,Customer_ID,CUST000908,Occupation,Trailing whitespace,Accountant,Accountant 
+customers,Customer_ID,CUST000836,Occupation,Trailing whitespace,Driver,Driver 
+customers,Customer_ID,CUST006333,Occupation,Trailing whitespace,Electrician,Electrician 
+customers,Customer_ID,CUST008613,Occupation,Trailing whitespace,Transport Operator,Transport Operator 
+customers,Customer_ID,CUST000481,Occupation,Trailing whitespace,IT Officer,IT Officer 
+customers,Customer_ID,CUST001105,Occupation,Trailing whitespace,Restaurant Owner,Restaurant Owner 
+customers,Customer_ID,CUST000433,Occupation,Trailing whitespace,Teacher,Teacher 
+customers,Customer_ID,CUST010394,Occupation,Trailing whitespace,Hardware Store Owner,Hardware Store Owner 
+customers,Customer_ID,CUST003163,Occupation,Trailing whitespace,Wholesaler,Wholesaler 
+customers,Customer_ID,CUST003000,Occupation,Trailing whitespace,Engineer,Engineer 
+customers,Customer_ID,CUST000336,Occupation,Trailing whitespace,Lecturer,Lecturer 
+customers,Customer_ID,CUST007182,Occupation,Trailing whitespace,Procurement Officer,Procurement Officer 
+customers,Customer_ID,CUST003523,Occupation,Trailing whitespace,Administrator,Administrator 
+customers,Customer_ID,CUST006717,Occupation,Trailing whitespace,Police Officer,Police Officer 
+customers,Customer_ID,CUST008345,Occupation,Trailing whitespace,Civil Servant,Civil Servant 
+customers,Customer_ID,CUST011771,Occupation,Trailing whitespace,Procurement Officer,Procurement Officer 
+customers,Customer_ID,CUST007049,Occupation,Trailing whitespace,Engineer,Engineer 
+customers,Customer_ID,CUST001664,Occupation,Trailing whitespace,Livestock Keeper,Livestock Keeper 
+customers,Customer_ID,CUST008022,Occupation,Trailing whitespace,Technician,Technician 
+customers,Customer_ID,CUST006971,Occupation,Trailing whitespace,Engineer,Engineer 
+customers,Customer_ID,CUST004240,Residential_Region,Inconsistent region spelling,Dar es Salaam,Dar Es Salaam
+customers,Customer_ID,CUST009394,Residential_Region,Inconsistent region spelling,Dar es Salaam,dar es salaam
+customers,Customer_ID,CUST001195,Residential_Region,Inconsistent region spelling,Dar es Salaam,DSM
+customers,Customer_ID,CUST003398,Residential_Region,Inconsistent region spelling,Dar es Salaam,Dar Es Salaam
+customers,Customer_ID,CUST007916,Residential_Region,Inconsistent region spelling,Dar es Salaam,Dar Es Salaam
+customers,Customer_ID,CUST000978,Residential_Region,Inconsistent region spelling,Dar es Salaam,dar es salaam
+customers,Customer_ID,CUST007782,Residential_Region,Inconsistent region spelling,Dar es Salaam,Dar Es Salaam
+customers,Customer_ID,CUST012479,Residential_Region,Inconsistent region spelling,Dar es Salaam,Dar Es Salaam
+customers,Customer_ID,CUST004578,Residential_Region,Inconsistent region spelling,Dar es Salaam,DSM
+customers,Customer_ID,CUST002354,Residential_Region,Inconsistent region spelling,Dar es Salaam,Dar Es Salaam
+customers,Customer_ID,CUST005776,Residential_Region,Inconsistent region spelling,Dar es Salaam,dar es salaam
+customers,Customer_ID,CUST011635,Residential_Region,Inconsistent region spelling,Dar es Salaam,Dar Es Salaam
+customers,Customer_ID,CUST006477,Residential_Region,Inconsistent region spelling,Dar es Salaam,DSM
+customers,Customer_ID,CUST007302,Residential_Region,Inconsistent region spelling,Dar es Salaam,Dar Es Salaam
+customers,Customer_ID,CUST006050,Residential_Region,Inconsistent region spelling,Dar es Salaam,DSM
+customers,Customer_ID,CUST000007,Residential_Region,Inconsistent region spelling,Dar es Salaam,Dar Es Salaam
+customers,Customer_ID,CUST007751,Residential_Region,Inconsistent region spelling,Dar es Salaam,dar es salaam
+customers,Customer_ID,CUST004976,Residential_Region,Inconsistent region spelling,Dar es Salaam,DSM
+customers,Customer_ID,CUST001005,Residential_Region,Inconsistent region spelling,Dar es Salaam,dar es salaam
+customers,Customer_ID,CUST009939,Residential_Region,Inconsistent region spelling,Dar es Salaam,dar es salaam
+customers,Customer_ID,CUST002677,Residential_Region,Inconsistent region spelling,Dar es Salaam,dar es salaam
+customers,Customer_ID,CUST010200,Residential_Region,Inconsistent region spelling,Dar es Salaam,DSM
+customers,Customer_ID,CUST000838,Residential_Region,Inconsistent region spelling,Dar es Salaam,Dar Es Salaam
+customers,Customer_ID,CUST004239,Residential_Region,Inconsistent region spelling,Dar es Salaam,Dar Es Salaam
+customers,Customer_ID,CUST009107,Residential_Region,Inconsistent region spelling,Dar es Salaam,DSM
+customers,Customer_ID,CUST003816,Residential_Region,Inconsistent region spelling,Dar es Salaam,Dar Es Salaam
+customers,Customer_ID,CUST004078,Residential_Region,Inconsistent region spelling,Dar es Salaam,dar es salaam
+customers,Customer_ID,CUST008010,Residential_Region,Inconsistent region spelling,Dar es Salaam,DSM
+customers,Customer_ID,CUST003280,Residential_Region,Inconsistent region spelling,Dar es Salaam,dar es salaam
+customers,Customer_ID,CUST003444,Residential_Region,Inconsistent region spelling,Dar es Salaam,Dar Es Salaam
+customers,Customer_ID,CUST004164,Gender,Abbreviated category value,Female,F
+customers,Customer_ID,CUST008888,Gender,Abbreviated category value,Female,F
+customers,Customer_ID,CUST008687,Gender,Abbreviated category value,Female,F
+customers,Customer_ID,CUST008183,Gender,Abbreviated category value,Female,F
+customers,Customer_ID,CUST010535,Gender,Abbreviated category value,Male,M
+customers,Customer_ID,CUST006761,Gender,Abbreviated category value,Female,F
+customers,Customer_ID,CUST011335,Gender,Abbreviated category value,Female,F
+customers,Customer_ID,CUST004793,Gender,Abbreviated category value,Male,M
+customers,Customer_ID,CUST004431,Gender,Abbreviated category value,Female,F
+customers,Customer_ID,CUST008801,Gender,Abbreviated category value,Female,F
+customers,Customer_ID,CUST004311,Gender,Abbreviated category value,Female,F
+customers,Customer_ID,CUST010747,Gender,Abbreviated category value,Male,M
+customers,Customer_ID,CUST003270,Gender,Abbreviated category value,Female,F
+customers,Customer_ID,CUST011587,Gender,Abbreviated category value,Male,M
+customers,Customer_ID,CUST001779,Gender,Abbreviated category value,Male,M
+customers,Customer_ID,CUST009582,Gender,Abbreviated category value,Female,F
+customers,Customer_ID,CUST010684,Gender,Abbreviated category value,Male,M
+customers,Customer_ID,CUST006595,Gender,Abbreviated category value,Female,F
+customers,Customer_ID,CUST009134,Gender,Abbreviated category value,Female,F
+customers,Customer_ID,CUST008727,Gender,Abbreviated category value,Male,M
+customers,Customer_ID,CUST010419,Gender,Abbreviated category value,Female,F
+customers,Customer_ID,CUST001235,Gender,Abbreviated category value,Male,M
+customers,Customer_ID,CUST005988,Gender,Abbreviated category value,Female,F
+customers,Customer_ID,CUST004372,Gender,Abbreviated category value,Male,M
+customers,Customer_ID,CUST002730,Gender,Abbreviated category value,Male,M
+customers,Customer_ID,CUST004859,Annual_Income,Annual_Income keyed as monthly amount (does not equal Monthly_Income x 12),7740000,645000
+customers,Customer_ID,CUST006287,Annual_Income,Annual_Income keyed as monthly amount (does not equal Monthly_Income x 12),13080000,1090000
+customers,Customer_ID,CUST006668,Annual_Income,Annual_Income keyed as monthly amount (does not equal Monthly_Income x 12),6420000,535000
+customers,Customer_ID,CUST007676,Annual_Income,Annual_Income keyed as monthly amount (does not equal Monthly_Income x 12),45960000,3830000
+customers,Customer_ID,CUST011609,Annual_Income,Annual_Income keyed as monthly amount (does not equal Monthly_Income x 12),13800000,1150000
+customers,Customer_ID,CUST010905,Annual_Income,Annual_Income keyed as monthly amount (does not equal Monthly_Income x 12),5700000,475000
+customers,Customer_ID,CUST012293,Annual_Income,Annual_Income keyed as monthly amount (does not equal Monthly_Income x 12),4140000,345000
+customers,Customer_ID,CUST002113,Annual_Income,Annual_Income keyed as monthly amount (does not equal Monthly_Income x 12),28440000,2370000
+customers,Customer_ID,CUST003072,Annual_Income,Annual_Income keyed as monthly amount (does not equal Monthly_Income x 12),11940000,995000
+customers,Customer_ID,CUST001866,Annual_Income,Annual_Income keyed as monthly amount (does not equal Monthly_Income x 12),10140000,845000
+customers,Customer_ID,CUST002546,Annual_Income,Annual_Income keyed as monthly amount (does not equal Monthly_Income x 12),14280000,1190000
+customers,Customer_ID,CUST010293,Annual_Income,Annual_Income keyed as monthly amount (does not equal Monthly_Income x 12),19860000,1655000
+customers,Customer_ID,CUST002633,Annual_Income,Annual_Income keyed as monthly amount (does not equal Monthly_Income x 12),18060000,1505000
+customers,Customer_ID,CUST005962,Annual_Income,Annual_Income keyed as monthly amount (does not equal Monthly_Income x 12),31320000,2610000
+customers,Customer_ID,CUST007616,Annual_Income,Annual_Income keyed as monthly amount (does not equal Monthly_Income x 12),19320000,1610000
+customers,Customer_ID,CUST000116,Annual_Income,Annual_Income keyed as monthly amount (does not equal Monthly_Income x 12),5460000,455000
+customers,Customer_ID,CUST003970,Annual_Income,Annual_Income keyed as monthly amount (does not equal Monthly_Income x 12),7380000,615000
+customers,Customer_ID,CUST001574,Annual_Income,Annual_Income keyed as monthly amount (does not equal Monthly_Income x 12),5220000,435000
+customers,Customer_ID,CUST008084,Annual_Income,Annual_Income keyed as monthly amount (does not equal Monthly_Income x 12),18120000,1510000
+customers,Customer_ID,CUST007637,Annual_Income,Annual_Income keyed as monthly amount (does not equal Monthly_Income x 12),6000000,500000
+loan_applications,Application_ID,APP005775,Rejection_Reason,Non-standard category label,High Debt-to-Income Ratio,High DTI
+loan_applications,Application_ID,APP012604,Rejection_Reason,Non-standard category label,High Debt-to-Income Ratio,High DTI
+loan_applications,Application_ID,APP006264,Rejection_Reason,Non-standard category label,High Debt-to-Income Ratio,High DTI
+loan_applications,Application_ID,APP014093,Rejection_Reason,Non-standard category label,High Debt-to-Income Ratio,High DTI
+loan_applications,Application_ID,APP023279,Rejection_Reason,Non-standard category label,High Debt-to-Income Ratio,High DTI
+loan_applications,Application_ID,APP016673,Rejection_Reason,Non-standard category label,High Debt-to-Income Ratio,High DTI
+loan_applications,Application_ID,APP010695,Rejection_Reason,Non-standard category label,High Debt-to-Income Ratio,High DTI
+loan_applications,Application_ID,APP023174,Rejection_Reason,Non-standard category label,High Debt-to-Income Ratio,High DTI
+loan_applications,Application_ID,APP010891,Rejection_Reason,Non-standard category label,High Debt-to-Income Ratio,High DTI
+loan_applications,Application_ID,APP019628,Rejection_Reason,Non-standard category label,High Debt-to-Income Ratio,High DTI
+loan_applications,Application_ID,APP005952,Rejection_Reason,Non-standard category label,High Debt-to-Income Ratio,High DTI
+loan_applications,Application_ID,APP017553,Rejection_Reason,Non-standard category label,High Debt-to-Income Ratio,High DTI
+loan_applications,Application_ID,APP012547,Rejection_Reason,Non-standard category label,High Debt-to-Income Ratio,High DTI
+loan_applications,Application_ID,APP007112,Rejection_Reason,Non-standard category label,High Debt-to-Income Ratio,High DTI
+loan_applications,Application_ID,APP004583,Rejection_Reason,Non-standard category label,High Debt-to-Income Ratio,High DTI
+loan_applications,Application_ID,APP013095,Rejection_Reason,Non-standard category label,High Debt-to-Income Ratio,High DTI
+loan_applications,Application_ID,APP003432,Rejection_Reason,Non-standard category label,High Debt-to-Income Ratio,High DTI
+loan_applications,Application_ID,APP022972,Rejection_Reason,Non-standard category label,High Debt-to-Income Ratio,High DTI
+loan_applications,Application_ID,APP015598,Rejection_Reason,Non-standard category label,High Debt-to-Income Ratio,High DTI
+loan_applications,Application_ID,APP005715,Rejection_Reason,Non-standard category label,High Debt-to-Income Ratio,High DTI
+loan_applications,Application_ID,APP016124,Rejection_Reason,Non-standard category label,High Debt-to-Income Ratio,High DTI
+loan_applications,Application_ID,APP006710,Rejection_Reason,Non-standard category label,High Debt-to-Income Ratio,High DTI
+loan_applications,Application_ID,APP011170,Rejection_Reason,Non-standard category label,High Debt-to-Income Ratio,High DTI
+loan_applications,Application_ID,APP011912,Rejection_Reason,Non-standard category label,High Debt-to-Income Ratio,High DTI
+loan_applications,Application_ID,APP017456,Rejection_Reason,Non-standard category label,High Debt-to-Income Ratio,High DTI
+loan_applications,Application_ID,APP012618,Rejection_Reason,Non-standard category label,High Debt-to-Income Ratio,High DTI
+loan_applications,Application_ID,APP018730,Rejection_Reason,Non-standard category label,High Debt-to-Income Ratio,High DTI
+loan_applications,Application_ID,APP022038,Rejection_Reason,Non-standard category label,High Debt-to-Income Ratio,High DTI
+loan_applications,Application_ID,APP005882,Rejection_Reason,Non-standard category label,High Debt-to-Income Ratio,High DTI
+loan_applications,Application_ID,APP022303,Rejection_Reason,Non-standard category label,High Debt-to-Income Ratio,High DTI
+loan_applications,Application_ID,APP013175,Rejection_Reason,Non-standard category label,High Debt-to-Income Ratio,High DTI
+loan_applications,Application_ID,APP021152,Rejection_Reason,Non-standard category label,High Debt-to-Income Ratio,High DTI
+loan_applications,Application_ID,APP021641,Rejection_Reason,Non-standard category label,High Debt-to-Income Ratio,High DTI
+loan_applications,Application_ID,APP010374,Rejection_Reason,Non-standard category label,High Debt-to-Income Ratio,High DTI
+loan_applications,Application_ID,APP007950,Rejection_Reason,Non-standard category label,High Debt-to-Income Ratio,High DTI
+loan_applications,Application_ID,APP014494,Rejection_Reason,Non-standard category label,High Debt-to-Income Ratio,High DTI
+loan_applications,Application_ID,APP007385,Rejection_Reason,Non-standard category label,High Debt-to-Income Ratio,High DTI
+loan_applications,Application_ID,APP022796,Rejection_Reason,Non-standard category label,High Debt-to-Income Ratio,High DTI
+loan_applications,Application_ID,APP020351,Rejection_Reason,Non-standard category label,High Debt-to-Income Ratio,High DTI
+loan_applications,Application_ID,APP004875,Rejection_Reason,Non-standard category label,High Debt-to-Income Ratio,High DTI
+loan_applications,Application_ID,APP008114,Loan_Purpose,Inconsistent text casing,Debt Consolidation,DEBT CONSOLIDATION
+loan_applications,Application_ID,APP000871,Loan_Purpose,Inconsistent text casing,Medical Expenses,MEDICAL EXPENSES
+loan_applications,Application_ID,APP014914,Loan_Purpose,Inconsistent text casing,Medical Expenses,MEDICAL EXPENSES
+loan_applications,Application_ID,APP015284,Loan_Purpose,Inconsistent text casing,University Tuition,UNIVERSITY TUITION
+loan_applications,Application_ID,APP001168,Loan_Purpose,Inconsistent text casing,Business Expansion,BUSINESS EXPANSION
+loan_applications,Application_ID,APP003270,Loan_Purpose,Inconsistent text casing,Debt Consolidation,DEBT CONSOLIDATION
+loan_applications,Application_ID,APP023800,Loan_Purpose,Inconsistent text casing,Equipment Purchase,EQUIPMENT PURCHASE
+loan_applications,Application_ID,APP013804,Loan_Purpose,Inconsistent text casing,Household Consumption,HOUSEHOLD CONSUMPTION
+loan_applications,Application_ID,APP004292,Loan_Purpose,Inconsistent text casing,University Tuition,UNIVERSITY TUITION
+loan_applications,Application_ID,APP010398,Loan_Purpose,Inconsistent text casing,Home Purchase,HOME PURCHASE
+loan_applications,Application_ID,APP004622,Loan_Purpose,Inconsistent text casing,Events and Celebrations,EVENTS AND CELEBRATIONS
+loan_applications,Application_ID,APP011318,Loan_Purpose,Inconsistent text casing,Vehicle Purchase,VEHICLE PURCHASE
+loan_applications,Application_ID,APP023079,Loan_Purpose,Inconsistent text casing,Household Consumption,HOUSEHOLD CONSUMPTION
+loan_applications,Application_ID,APP010149,Loan_Purpose,Inconsistent text casing,Debt Consolidation,DEBT CONSOLIDATION
+loan_applications,Application_ID,APP023003,Loan_Purpose,Inconsistent text casing,Medical Expenses,MEDICAL EXPENSES
+repayment_transactions,Payment_ID,PAY0147161,Payment_Method,Inconsistent text casing,Mobile Money,MOBILE MONEY
+repayment_transactions,Payment_ID,PAY0000665,Payment_Method,Inconsistent text casing,Mobile Money,mobile money
+repayment_transactions,Payment_ID,PAY0055635,Payment_Method,Inconsistent text casing,Mobile Money,mobile money
+repayment_transactions,Payment_ID,PAY0158893,Payment_Method,Inconsistent text casing,Mobile Money,MOBILE MONEY
+repayment_transactions,Payment_ID,PAY0243130,Payment_Method,Inconsistent text casing,Mobile Money,MOBILE MONEY
+repayment_transactions,Payment_ID,PAY0247795,Payment_Method,Inconsistent text casing,Mobile Money,MOBILE MONEY
+repayment_transactions,Payment_ID,PAY0137127,Payment_Method,Inconsistent text casing,Mobile Money,mobile money
+repayment_transactions,Payment_ID,PAY0142455,Payment_Method,Inconsistent text casing,Mobile Money,mobile money
+repayment_transactions,Payment_ID,PAY0183714,Payment_Method,Inconsistent text casing,Mobile Money,Mobile money
+repayment_transactions,Payment_ID,PAY0136129,Payment_Method,Inconsistent text casing,Mobile Money,Mobile money
+repayment_transactions,Payment_ID,PAY0161489,Payment_Method,Inconsistent text casing,Mobile Money,MOBILE MONEY
+repayment_transactions,Payment_ID,PAY0023116,Payment_Method,Inconsistent text casing,Mobile Money,mobile money
+repayment_transactions,Payment_ID,PAY0087006,Payment_Method,Inconsistent text casing,Mobile Money,MOBILE MONEY
+repayment_transactions,Payment_ID,PAY0064607,Payment_Method,Inconsistent text casing,Mobile Money,MOBILE MONEY
+repayment_transactions,Payment_ID,PAY0110556,Payment_Method,Inconsistent text casing,Mobile Money,mobile money
+repayment_transactions,Payment_ID,PAY0014619,Payment_Method,Inconsistent text casing,Mobile Money,Mobile money
+repayment_transactions,Payment_ID,PAY0240295,Payment_Method,Inconsistent text casing,Mobile Money,mobile money
+repayment_transactions,Payment_ID,PAY0187568,Payment_Method,Inconsistent text casing,Mobile Money,Mobile money
+repayment_transactions,Payment_ID,PAY0008337,Payment_Method,Inconsistent text casing,Mobile Money,Mobile money
+repayment_transactions,Payment_ID,PAY0082849,Payment_Method,Inconsistent text casing,Mobile Money,mobile money
+repayment_transactions,Payment_ID,PAY0234236,Payment_Method,Inconsistent text casing,Mobile Money,Mobile money
+repayment_transactions,Payment_ID,PAY0161100,Payment_Method,Inconsistent text casing,Mobile Money,Mobile money
+repayment_transactions,Payment_ID,PAY0228353,Payment_Method,Inconsistent text casing,Mobile Money,Mobile money
+repayment_transactions,Payment_ID,PAY0060743,Payment_Method,Inconsistent text casing,Mobile Money,MOBILE MONEY
+repayment_transactions,Payment_ID,PAY0206390,Payment_Method,Inconsistent text casing,Mobile Money,MOBILE MONEY
+repayment_transactions,Payment_ID,PAY0217005,Payment_Method,Inconsistent text casing,Mobile Money,mobile money
+repayment_transactions,Payment_ID,PAY0215468,Payment_Method,Inconsistent text casing,Mobile Money,MOBILE MONEY
+repayment_transactions,Payment_ID,PAY0189388,Payment_Method,Inconsistent text casing,Mobile Money,Mobile money
+repayment_transactions,Payment_ID,PAY0095483,Payment_Method,Inconsistent text casing,Mobile Money,mobile money
+repayment_transactions,Payment_ID,PAY0015091,Payment_Method,Inconsistent text casing,Mobile Money,MOBILE MONEY
+repayment_transactions,Payment_ID,PAY0079700,Payment_Method,Inconsistent text casing,Mobile Money,mobile money
+repayment_transactions,Payment_ID,PAY0257075,Payment_Method,Inconsistent text casing,Mobile Money,MOBILE MONEY
+repayment_transactions,Payment_ID,PAY0206782,Payment_Method,Inconsistent text casing,Mobile Money,mobile money
+repayment_transactions,Payment_ID,PAY0207827,Payment_Method,Inconsistent text casing,Mobile Money,MOBILE MONEY
+repayment_transactions,Payment_ID,PAY0235927,Payment_Method,Inconsistent text casing,Mobile Money,MOBILE MONEY
+repayment_transactions,Payment_ID,PAY0165580,Payment_Method,Inconsistent text casing,Mobile Money,mobile money
+repayment_transactions,Payment_ID,PAY0128282,Payment_Method,Inconsistent text casing,Mobile Money,MOBILE MONEY
+repayment_transactions,Payment_ID,PAY0073579,Payment_Method,Inconsistent text casing,Mobile Money,MOBILE MONEY
+repayment_transactions,Payment_ID,PAY0232334,Payment_Method,Inconsistent text casing,Mobile Money,Mobile money
+repayment_transactions,Payment_ID,PAY0032943,Payment_Method,Inconsistent text casing,Mobile Money,Mobile money
+repayment_transactions,Payment_ID,PAY0071540,Payment_Method,Inconsistent text casing,Mobile Money,Mobile money
+repayment_transactions,Payment_ID,PAY0182464,Payment_Method,Inconsistent text casing,Mobile Money,mobile money
+repayment_transactions,Payment_ID,PAY0150810,Payment_Method,Inconsistent text casing,Mobile Money,Mobile money
+repayment_transactions,Payment_ID,PAY0204665,Payment_Method,Inconsistent text casing,Mobile Money,MOBILE MONEY
+repayment_transactions,Payment_ID,PAY0224198,Payment_Method,Inconsistent text casing,Mobile Money,mobile money
+repayment_transactions,Payment_ID,PAY0030156,Payment_Method,Inconsistent text casing,Mobile Money,MOBILE MONEY
+repayment_transactions,Payment_ID,PAY0081277,Payment_Method,Inconsistent text casing,Mobile Money,Mobile money
+repayment_transactions,Payment_ID,PAY0059509,Payment_Method,Inconsistent text casing,Mobile Money,mobile money
+repayment_transactions,Payment_ID,PAY0171156,Payment_Method,Inconsistent text casing,Mobile Money,Mobile money
+repayment_transactions,Payment_ID,PAY0211291,Payment_Method,Inconsistent text casing,Mobile Money,MOBILE MONEY
+repayment_transactions,Payment_ID,PAY0016289,Payment_Method,Inconsistent text casing,Mobile Money,MOBILE MONEY
+repayment_transactions,Payment_ID,PAY0229249,Payment_Method,Inconsistent text casing,Mobile Money,mobile money
+repayment_transactions,Payment_ID,PAY0209224,Payment_Method,Inconsistent text casing,Mobile Money,MOBILE MONEY
+repayment_transactions,Payment_ID,PAY0212422,Payment_Method,Inconsistent text casing,Mobile Money,mobile money
+repayment_transactions,Payment_ID,PAY0057364,Payment_Method,Inconsistent text casing,Mobile Money,mobile money
+repayment_transactions,Payment_ID,PAY0120009,Payment_Method,Inconsistent text casing,Mobile Money,mobile money
+repayment_transactions,Payment_ID,PAY0225854,Payment_Method,Inconsistent text casing,Mobile Money,mobile money
+repayment_transactions,Payment_ID,PAY0080951,Payment_Method,Inconsistent text casing,Mobile Money,MOBILE MONEY
+repayment_transactions,Payment_ID,PAY0247368,Payment_Method,Inconsistent text casing,Mobile Money,Mobile money
+repayment_transactions,Payment_ID,PAY0211152,Payment_Method,Inconsistent text casing,Mobile Money,mobile money
+repayment_transactions,Payment_ID,PAY0202583,Payment_Method,Inconsistent text casing,Mobile Money,MOBILE MONEY
+repayment_transactions,Payment_ID,PAY0115325,Payment_Method,Inconsistent text casing,Mobile Money,Mobile money
+repayment_transactions,Payment_ID,PAY0040102,Payment_Method,Inconsistent text casing,Mobile Money,mobile money
+repayment_transactions,Payment_ID,PAY0171450,Payment_Method,Inconsistent text casing,Mobile Money,MOBILE MONEY
+repayment_transactions,Payment_ID,PAY0122117,Payment_Method,Inconsistent text casing,Mobile Money,mobile money
+repayment_transactions,Payment_ID,PAY0227439,Payment_Method,Inconsistent text casing,Mobile Money,MOBILE MONEY
+repayment_transactions,Payment_ID,PAY0084549,Payment_Method,Inconsistent text casing,Mobile Money,Mobile money
+repayment_transactions,Payment_ID,PAY0129697,Payment_Method,Inconsistent text casing,Mobile Money,Mobile money
+repayment_transactions,Payment_ID,PAY0222686,Payment_Method,Inconsistent text casing,Mobile Money,mobile money
+repayment_transactions,Payment_ID,PAY0212188,Payment_Method,Inconsistent text casing,Mobile Money,mobile money
+repayment_transactions,Payment_ID,PAY0052063,Payment_Method,Inconsistent text casing,Mobile Money,Mobile money
+repayment_transactions,Payment_ID,PAY0004537,Payment_Method,Inconsistent text casing,Mobile Money,mobile money
+repayment_transactions,Payment_ID,PAY0104489,Payment_Method,Inconsistent text casing,Mobile Money,mobile money
+repayment_transactions,Payment_ID,PAY0243076,Payment_Method,Inconsistent text casing,Mobile Money,MOBILE MONEY
+repayment_transactions,Payment_ID,PAY0197636,Payment_Method,Inconsistent text casing,Mobile Money,Mobile money
+repayment_transactions,Payment_ID,PAY0062646,Payment_Method,Inconsistent text casing,Mobile Money,mobile money
+repayment_transactions,Payment_ID,PAY0228405,Payment_Method,Inconsistent text casing,Mobile Money,mobile money
+repayment_transactions,Payment_ID,PAY0149220,Payment_Method,Inconsistent text casing,Mobile Money,MOBILE MONEY
+repayment_transactions,Payment_ID,PAY0165310,Payment_Method,Inconsistent text casing,Mobile Money,Mobile money
+repayment_transactions,Payment_ID,PAY0180904,Payment_Method,Inconsistent text casing,Mobile Money,mobile money
+repayment_transactions,Payment_ID,PAY0084283,Payment_Method,Inconsistent text casing,Mobile Money,Mobile money
+repayment_transactions,Payment_ID,PAY0209187,Payment_Method,Inconsistent text casing,Mobile Money,mobile money
+repayment_transactions,Payment_ID,PAY0167954,Payment_Method,Inconsistent text casing,Mobile Money,MOBILE MONEY
+repayment_transactions,Payment_ID,PAY0093030,Payment_Method,Inconsistent text casing,Mobile Money,MOBILE MONEY
+repayment_transactions,Payment_ID,PAY0046396,Payment_Method,Inconsistent text casing,Mobile Money,MOBILE MONEY
+repayment_transactions,Payment_ID,PAY0055237,Payment_Method,Inconsistent text casing,Mobile Money,mobile money
+repayment_transactions,Payment_ID,PAY0168414,Payment_Method,Inconsistent text casing,Mobile Money,MOBILE MONEY
+repayment_transactions,Payment_ID,PAY0155549,Payment_Method,Inconsistent text casing,Mobile Money,MOBILE MONEY
+repayment_transactions,Payment_ID,PAY0257238,Payment_Method,Inconsistent text casing,Mobile Money,MOBILE MONEY
+repayment_transactions,Payment_ID,PAY0082946,Payment_Method,Inconsistent text casing,Mobile Money,MOBILE MONEY
+repayment_transactions,Payment_ID,PAY0189081,Payment_Method,Non-standard category label,Bank Transfer,Bank Trf
+repayment_transactions,Payment_ID,PAY0153443,Payment_Method,Non-standard category label,Bank Transfer,Bank Trf
+repayment_transactions,Payment_ID,PAY0082753,Payment_Method,Non-standard category label,Bank Transfer,Bank Trf
+repayment_transactions,Payment_ID,PAY0201695,Payment_Method,Non-standard category label,Bank Transfer,Bank Trf
+repayment_transactions,Payment_ID,PAY0090422,Payment_Method,Non-standard category label,Bank Transfer,Bank Trf
+repayment_transactions,Payment_ID,PAY0119783,Payment_Method,Non-standard category label,Bank Transfer,Bank Trf
+repayment_transactions,Payment_ID,PAY0106571,Payment_Method,Non-standard category label,Bank Transfer,Bank Trf
+repayment_transactions,Payment_ID,PAY0209883,Payment_Method,Non-standard category label,Bank Transfer,Bank Trf
+repayment_transactions,Payment_ID,PAY0252751,Payment_Method,Non-standard category label,Bank Transfer,Bank Trf
+repayment_transactions,Payment_ID,PAY0060848,Payment_Method,Non-standard category label,Bank Transfer,Bank Trf
+repayment_transactions,Payment_ID,PAY0094902,Payment_Method,Non-standard category label,Bank Transfer,Bank Trf
+repayment_transactions,Payment_ID,PAY0142146,Payment_Method,Non-standard category label,Bank Transfer,Bank Trf
+repayment_transactions,Payment_ID,PAY0155869,Payment_Method,Non-standard category label,Bank Transfer,Bank Trf
+repayment_transactions,Payment_ID,PAY0091558,Payment_Method,Non-standard category label,Bank Transfer,Bank Trf
+repayment_transactions,Payment_ID,PAY0173947,Payment_Method,Non-standard category label,Bank Transfer,Bank Trf
+repayment_transactions,Payment_ID,PAY0207820,Payment_Method,Non-standard category label,Bank Transfer,Bank Trf
+repayment_transactions,Payment_ID,PAY0136926,Payment_Method,Non-standard category label,Bank Transfer,Bank Trf
+repayment_transactions,Payment_ID,PAY0126797,Payment_Method,Non-standard category label,Bank Transfer,Bank Trf
+repayment_transactions,Payment_ID,PAY0122169,Payment_Method,Non-standard category label,Bank Transfer,Bank Trf
+repayment_transactions,Payment_ID,PAY0128096,Payment_Method,Non-standard category label,Bank Transfer,Bank Trf
+repayment_transactions,Payment_ID,PAY0026132,Payment_Method,Non-standard category label,Bank Transfer,Bank Trf
+repayment_transactions,Payment_ID,PAY0123458,Payment_Method,Non-standard category label,Bank Transfer,Bank Trf
+repayment_transactions,Payment_ID,PAY0038027,Payment_Method,Non-standard category label,Bank Transfer,Bank Trf
+repayment_transactions,Payment_ID,PAY0092472,Payment_Method,Non-standard category label,Bank Transfer,Bank Trf
+repayment_transactions,Payment_ID,PAY0215464,Payment_Method,Non-standard category label,Bank Transfer,Bank Trf
+repayment_transactions,Payment_ID,PAY0082232,Payment_Method,Non-standard category label,Bank Transfer,Bank Trf
+repayment_transactions,Payment_ID,PAY0115216,Payment_Method,Non-standard category label,Bank Transfer,Bank Trf
+repayment_transactions,Payment_ID,PAY0042052,Payment_Method,Non-standard category label,Bank Transfer,Bank Trf
+repayment_transactions,Payment_ID,PAY0226072,Payment_Method,Non-standard category label,Bank Transfer,Bank Trf
+repayment_transactions,Payment_ID,PAY0251720,Payment_Method,Non-standard category label,Bank Transfer,Bank Trf
+repayment_transactions,Payment_ID,PAY0006413,Payment_Method,Non-standard category label,Bank Transfer,Bank Trf
+repayment_transactions,Payment_ID,PAY0018237,Payment_Method,Non-standard category label,Bank Transfer,Bank Trf
+repayment_transactions,Payment_ID,PAY0239395,Payment_Method,Non-standard category label,Bank Transfer,Bank Trf
+repayment_transactions,Payment_ID,PAY0184294,Payment_Method,Non-standard category label,Bank Transfer,Bank Trf
+repayment_transactions,Payment_ID,PAY0100660,Payment_Method,Non-standard category label,Bank Transfer,Bank Trf
+repayment_transactions,Payment_ID,PAY0170480,Payment_Method,Non-standard category label,Bank Transfer,Bank Trf
+repayment_transactions,Payment_ID,PAY0208881,Payment_Method,Non-standard category label,Bank Transfer,Bank Trf
+repayment_transactions,Payment_ID,PAY0008285,Payment_Method,Non-standard category label,Bank Transfer,Bank Trf
+repayment_transactions,Payment_ID,PAY0017466,Payment_Method,Non-standard category label,Bank Transfer,Bank Trf
+repayment_transactions,Payment_ID,PAY0193402,Payment_Method,Non-standard category label,Bank Transfer,Bank Trf
+loan_accounts,Loan_ID,LN008785,Collateral_Type,Inconsistent text casing,Vehicle,vehicle
+loan_accounts,Loan_ID,LN017507,Collateral_Type,Inconsistent text casing,Vehicle,vehicle
+loan_accounts,Loan_ID,LN014930,Collateral_Type,Inconsistent text casing,Vehicle,vehicle
+loan_accounts,Loan_ID,LN016054,Collateral_Type,Inconsistent text casing,Vehicle,vehicle
+loan_accounts,Loan_ID,LN009582,Collateral_Type,Inconsistent text casing,Vehicle,vehicle
+loan_accounts,Loan_ID,LN015644,Collateral_Type,Inconsistent text casing,Vehicle,vehicle
+loan_accounts,Loan_ID,LN001586,Collateral_Type,Inconsistent text casing,Vehicle,vehicle
+loan_accounts,Loan_ID,LN004401,Collateral_Type,Inconsistent text casing,Vehicle,vehicle
+loan_accounts,Loan_ID,LN016744,Collateral_Type,Inconsistent text casing,Vehicle,vehicle
+loan_accounts,Loan_ID,LN000602,Collateral_Type,Inconsistent text casing,Vehicle,vehicle
+loan_accounts,Loan_ID,LN016682,Collateral_Type,Inconsistent text casing,Vehicle,vehicle
+loan_accounts,Loan_ID,LN008770,Collateral_Type,Inconsistent text casing,Vehicle,vehicle
+loan_accounts,Loan_ID,LN012148,Collateral_Type,Inconsistent text casing,Vehicle,vehicle
+loan_accounts,Loan_ID,LN015743,Collateral_Type,Inconsistent text casing,Vehicle,vehicle
+loan_accounts,Loan_ID,LN011019,Collateral_Type,Inconsistent text casing,Vehicle,vehicle
