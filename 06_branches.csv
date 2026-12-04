@@ -1,0 +1,31 @@
+Branch_ID,Branch_Name,Region,Branch_Type,Opening_Date
+BR001,Kariakoo,Dar es Salaam,Main Branch,2008-03-10
+BR002,Posta,Dar es Salaam,Full Branch,2006-06-01
+BR003,Mlimani City,Dar es Salaam,Full Branch,2012-09-15
+BR004,Mikocheni,Dar es Salaam,Full Branch,2014-02-20
+BR005,Mbagala,Dar es Salaam,Sub-Branch,2016-05-12
+BR006,Ubungo,Dar es Salaam,Full Branch,2015-11-01
+BR007,Kinondoni,Dar es Salaam,Sub-Branch,2018-07-23
+BR008,Tegeta,Dar es Salaam,Sub-Branch,2024-03-18
+BR009,Arusha Central,Arusha,Full Branch,2007-04-02
+BR010,Njiro,Arusha,Sub-Branch,2017-08-14
+BR011,Sakina,Arusha,Sub-Branch,2023-06-05
+BR012,Mwanza City,Mwanza,Full Branch,2009-01-19
+BR013,Rock City Mall,Mwanza,Sub-Branch,2016-10-03
+BR014,Igoma,Mwanza,Sub-Branch,2020-02-10
+BR015,Dodoma Central,Dodoma,Full Branch,2010-05-24
+BR016,Medeli,Dodoma,Sub-Branch,2019-09-09
+BR017,Nzuguni,Dodoma,Sub-Branch,2022-09-12
+BR018,Mbeya Town,Mbeya,Full Branch,2011-03-14
+BR019,Mwanjelwa,Mbeya,Sub-Branch,2019-01-21
+BR020,Morogoro Town,Morogoro,Full Branch,2011-08-08
+BR021,Msamvu,Morogoro,Sub-Branch,2018-10-15
+BR022,Tanga City,Tanga,Full Branch,2010-11-22
+BR023,Ngamiani,Tanga,Sub-Branch,2021-04-19
+BR024,Stone Town,Zanzibar,Full Branch,2009-07-06
+BR025,Mwanakwerekwe,Zanzibar,Sub-Branch,2017-03-27
+BR026,Moshi Town,Kilimanjaro,Full Branch,2010-02-01
+BR027,Majengo Moshi,Kilimanjaro,Sub-Branch,2020-06-15
+BR028,Iringa Town,Iringa,Full Branch,2013-09-30
+BR029,Bukoba Town,Kagera,Full Branch,2014-06-16
+BR030,Mtwara Town,Mtwara,Full Branch,2015-10-12
