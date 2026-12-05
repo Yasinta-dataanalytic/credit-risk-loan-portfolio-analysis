@@ -22,7 +22,6 @@ UNION ALL SELECT 'data_exceptions_log', COUNT(*) FROM `credit-risk-loan-portfoli
 
 **Result**
 
-![Row counts]
 <img width="1005" height="610" alt="01_row_counts" src="https://github.com/user-attachments/assets/cc38df3c-c3e5-4d77-8195-01575c76f5b4" />
 
 
@@ -50,7 +49,6 @@ WHERE Loan_Status IN ('Active', 'Delinquent', 'Defaulted');
 
 **Result**
 
-![Headline KPIs]
 <img width="945" height="552" alt="01_headline_kpis" src="https://github.com/user-attachments/assets/63ab5ff2-ecd5-4d04-a8f8-875a75e86807" />
 
 
@@ -73,7 +71,7 @@ FROM `credit-risk-loan-portfolio.credit_risk.repayment_transactions`;
 
 **Result**
 
-![Primary keys]
+
 <img width="1019" height="610" alt="01_primary_keys" src="https://github.com/user-attachments/assets/af575580-37ac-4b0a-beaf-4ff803b19831" />
 
 
@@ -94,7 +92,7 @@ WHERE c.Customer_ID IS NULL;
 
 **Result**
 
-![Orphan loans]
+
 <img width="1019" height="610" alt="01_primary_keys" src="https://github.com/user-attachments/assets/9935db50-878f-4514-a9eb-51a095ab6fce" />
 
 
