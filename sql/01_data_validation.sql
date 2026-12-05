@@ -13,7 +13,8 @@ UNION ALL SELECT 'repayment_transactions', COUNT(*) FROM `credit-risk-loan-portf
 UNION ALL SELECT 'loan_recovery', COUNT(*) FROM `credit-risk-loan-portfolio.credit_risk.loan_recovery`
 UNION ALL SELECT 'branches', COUNT(*) FROM `credit-risk-loan-portfolio.credit_risk.branches`
 UNION ALL SELECT 'loan_loss_assumptions', COUNT(*) FROM `credit-risk-loan-portfolio.credit_risk.loan_loss_assumptions`
-UNION ALL SELECT 'loan_monthly_snapshot', COUNT(*) FROM `credit-risk-loan-portfolio.credit_risk.loan_monthly_snapshot`;
+UNION ALL SELECT 'loan_monthly_snapshot', COUNT(*) FROM `credit-risk-loan-portfolio.credit_risk.loan_monthly_snapshot`
+UNION ALL SELECT 'data_exceptions_log', COUNT(*) FROM `credit-risk-loan-portfolio.credit_risk.data_exceptions_log`;
 
 -- 2) Headline portfolio KPIs on 2025-12-31 (on-book loans only)
 SELECT
@@ -27,3 +28,17 @@ SELECT
                     SUM(Total_Outstanding_Balance)) * 100, 2) AS npl_ratio_pct
 FROM `credit-risk-loan-portfolio.credit_risk.loan_accounts`
 WHERE Loan_Status IN ('Active', 'Delinquent', 'Defaulted');
+
+-- 3) Primary key check: duplicates should be 0 for each table
+SELECT 'customers' AS table_name, COUNT(*) - COUNT(DISTINCT Customer_ID) AS duplicate_keys
+FROM `credit-risk-loan-portfolio.credit_risk.customers`
+UNION ALL SELECT 'loan_accounts', COUNT(*) - COUNT(DISTINCT Loan_ID)
+FROM `credit-risk-loan-portfolio.credit_risk.loan_accounts`
+UNION ALL SELECT 'repayment_transactions', COUNT(*) - COUNT(DISTINCT Payment_ID)
+FROM `credit-risk-loan-portfolio.credit_risk.repayment_transactions`;
+
+-- 4) Foreign key check: orphan loans (loans with no matching customer) should be 0
+SELECT COUNT(*) AS orphan_loans
+FROM `credit-risk-loan-portfolio.credit_risk.loan_accounts` l
+LEFT JOIN `credit-risk-loan-portfolio.credit_risk.customers` c USING (Customer_ID)
+WHERE c.Customer_ID IS NULL;
