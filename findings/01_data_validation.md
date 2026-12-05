@@ -22,7 +22,9 @@ UNION ALL SELECT 'data_exceptions_log', COUNT(*) FROM `credit-risk-loan-portfoli
 
 **Result**
 
-![Row counts](../images/01_row_counts.png)
+![Row counts]
+<img width="1005" height="610" alt="01_row_counts" src="https://github.com/user-attachments/assets/cc38df3c-c3e5-4d77-8195-01575c76f5b4" />
+
 
 **Insight:** All 9 tables match the expected row counts exactly (12,500 customers, 23,826 applications, 17,804 loans, 257,549 repayments, 1,964 recoveries, 30 branches, 86,301 loss assumptions, 296,100 monthly snapshots, 360 logged exceptions). Nothing was truncated during upload. The first attempt at loading the exceptions log had 361 rows because the header was read as data; it was corrected before analysis.
 
@@ -48,7 +50,9 @@ WHERE Loan_Status IN ('Active', 'Delinquent', 'Defaulted');
 
 **Result**
 
-![Headline KPIs](../images/01_headline_kpis.png)
+![Headline KPIs]
+<img width="945" height="552" alt="01_headline_kpis" src="https://github.com/user-attachments/assets/63ab5ff2-ecd5-4d04-a8f8-875a75e86807" />
+
 
 **Insight:** 10,282 loans are on the books with TZS 72.40bn of principal outstanding. PAR30 is 5.25%, PAR90 is 4.12% and the NPL ratio is 4.21%. These match the independently computed values exactly. PAR30 is about 1.1 percentage points higher than PAR90, which is the share of the book in early-stage delinquency (30-89 days past due) that has not yet defaulted. NPL (4.21%) and PAR90 (4.12%) are close but not identical, because NPL is status-based and includes overdue interest while PAR90 is principal-based.
 
@@ -69,7 +73,9 @@ FROM `credit-risk-loan-portfolio.credit_risk.repayment_transactions`;
 
 **Result**
 
-![Primary keys](../images/01_primary_keys.png)
+![Primary keys]
+<img width="1019" height="610" alt="01_primary_keys" src="https://github.com/user-attachments/assets/af575580-37ac-4b0a-beaf-4ff803b19831" />
+
 
 **Insight:** There are 0 duplicate keys in customers, loan accounts and repayment transactions. Joins on these keys will not multiply rows.
 
@@ -88,7 +94,9 @@ WHERE c.Customer_ID IS NULL;
 
 **Result**
 
-![Orphan loans](../images/01_foreign_keys.png)
+![Orphan loans]
+<img width="1019" height="610" alt="01_primary_keys" src="https://github.com/user-attachments/assets/9935db50-878f-4514-a9eb-51a095ab6fce" />
+
 
 **Insight:** There are 0 orphan loans. Every loan links to a customer record, so segment analysis by customer attributes (income, employment, region) will cover the whole portfolio.
 
