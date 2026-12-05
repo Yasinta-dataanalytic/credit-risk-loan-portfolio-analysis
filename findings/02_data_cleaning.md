@@ -28,11 +28,11 @@ ORDER BY column_name, value;
 
 **Result**
 
-![Collateral type and gender values](../images/02_eda_categories_1.png)
+<img width="1919" height="911" alt="02_eda_categories_1" src="https://github.com/user-attachments/assets/3c5e04dc-b3e6-4d7b-b5d5-8b068d2121e5" />
 
-![Payment method values](../images/02_eda_categories_2.png)
+<img width="1918" height="990" alt="02_eda_categories_2" src="https://github.com/user-attachments/assets/17914912-31a7-4468-a653-f942e3eabaec" />
 
-![Rejection reason and region values](../images/02_eda_categories_3.png)
+<img width="1869" height="964" alt="02_eda_categories_3" src="https://github.com/user-attachments/assets/3a153972-f2f4-4f4a-829a-007d1c34c99f" />
 
 **Insight:** The same category appears under several spellings. Gender uses `M` and `F` next to `Male` and `Female`; Collateral_Type has `vehicle` next to `Vehicle`; Payment_Method has `Bank Trf`, `MOBILE MONEY`, `Mobile money` and `mobile money` next to the standard labels; Rejection_Reason has `High DTI` next to `High Debt-to-Income Ratio`; and Dar es Salaam is spelled `DSM`, `Dar Es Salaam` and `dar es salaam`. Left alone, a GROUP BY would split one category into several rows and understate each one.
 
@@ -45,8 +45,8 @@ The NULLs in Payment_Method (3,694) and Rejection_Reason (17,975) are legitimate
 ## Q2. How many records were affected, and are they fixed?
 
 Cleaning views were created for customers, loan applications, loan accounts and repayment transactions:
+<img width="1423" height="810" alt="02_views_created" src="https://github.com/user-attachments/assets/d988b523-3b34-480b-81dd-cbdf9912a0a0" />
 
-![Views created](../images/02_views_created.png)
 
 ```sql
 SELECT 'Gender not Male/Female' AS issue,
@@ -71,7 +71,9 @@ UNION ALL SELECT 'Rejection reason "High DTI"',
 
 **Result**
 
-![Rows affected before and after cleaning](../images/02_before_after_rows.png)
+<img width="1652" height="890" alt="02_before_after_rows" src="https://github.com/user-attachments/assets/ad41a8aa-6439-4c78-96d4-15d6a4270e22" />
+
+
 
 **Insight:** Every issue drops to **0** rows in the clean views: 25 gender abbreviations, 21 region variants (`DSM`, `Dar Es Salaam`), 20 customers whose Annual_Income had been keyed as a monthly amount, 15 lowercase collateral labels, 130 payment-method variants and 40 non-standard rejection reasons. The Annual_Income error matters most: for those 20 customers (0.16% of customers) income was understated twelve-fold, which would have distorted any income or DTI based segmentation.
 
