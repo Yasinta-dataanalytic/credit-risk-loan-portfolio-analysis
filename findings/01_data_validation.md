@@ -91,9 +91,8 @@ WHERE c.Customer_ID IS NULL;
 ```
 
 **Result**
+<img width="963" height="622" alt="Screenshot 2026-12-05 085758" src="https://github.com/user-attachments/assets/bd5f9163-bbd5-4879-94da-9cbfba7ae981" />
 
-
-<img width="1019" height="610" alt="01_primary_keys" src="https://github.com/user-attachments/assets/9935db50-878f-4514-a9eb-51a095ab6fce" />
 
 
 **Insight:** There are 0 orphan loans. Every loan links to a customer record, so segment analysis by customer attributes (income, employment, region) will cover the whole portfolio.
