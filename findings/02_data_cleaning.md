@@ -99,16 +99,16 @@ UNION ALL SELECT 'Payment_Method (distinct values)',
 ```
 
 **Result**
+<img width="1171" height="832" alt="02_distinct_values" src="https://github.com/user-attachments/assets/91cf1f27-f321-4de2-a3b6-02c8b04c57a9" />
 
-![Distinct values before and after](../images/02_distinct_values.png)
 
 ```sql
 SELECT DISTINCT Occupation
 FROM `credit-risk-loan-portfolio.credit_risk.customers_clean`
 WHERE LOWER(Occupation) LIKE 'it %';
 ```
+<img width="1509" height="838" alt="02_it_officer" src="https://github.com/user-attachments/assets/d714e7e8-e4bb-411a-a9e2-1b923fe7f0f3" />
 
-![IT Officer preserved](../images/02_it_officer.png)
 
 **Insight:** The number of distinct values falls to the true number of categories: Occupation 83 to 35, Loan_Purpose 28 to 19, Residential_Region 15 to 12 (the 12 regions in the data) and Payment_Method 9 to 5 (Mobile Money, Bank Transfer, Salary Deduction, Standing Order, Cash at Branch). A second check confirms that valid values were not damaged: `IT Officer` remains `IT Officer`.
 
