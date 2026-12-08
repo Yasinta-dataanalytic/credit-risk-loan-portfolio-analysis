@@ -37,10 +37,11 @@ ORDER BY vintage_quarter;
 ```
 
 **Result** (16 vintages; the second screenshot is scrolled to show the last rows)
+<img width="1264" height="721" alt="04_vintage_default_table_1" src="https://github.com/user-attachments/assets/fa5cf517-2493-4b07-83b1-0eb17ae5d24e" />
 
-![Vintage default rates, rows 1-14](../images/04_vintage_default_table_1.png)
+<img width="1255" height="718" alt="04_vintage_default_table_2" src="https://github.com/user-attachments/assets/52695699-312a-4d0a-825f-ae3bbc697187" />
 
-![Vintage default rates, rows 3-16](../images/04_vintage_default_table_2.png)
+
 
 **Insight:**
 - **Four consecutive vintages are clearly weaker.** At MOB 12, loans originated in 2023-Q3 (8.71%) and 2023-Q4 (8.54%) default far more than the 2022 to mid-2023 vintages (4.38% to 6.71%), and 2024-Q1 (7.23%) and 2024-Q2 (7.21%) are still elevated.
