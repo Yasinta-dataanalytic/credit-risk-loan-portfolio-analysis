@@ -29,7 +29,8 @@ ORDER BY Snapshot_Date;
 
 **Result** (green line: PAR30; the two lower, overlapping lines: PAR90 and NPL ratio)
 
-![PAR30, PAR90 and NPL ratio by month](../images/03_par_npl_trend_chart.png)
+<img width="1280" height="716" alt="03_par_npl_trend_chart" src="https://github.com/user-attachments/assets/379e2130-0428-49a3-aa86-976bb94d67ef" />
+
 
 **Insight:**
 - **The book was clean at first because it was young.** NPL stayed at 0% until May 2022 and below 1% for all of 2022. A loan cannot reach 90 days past due until months after disbursement, so early figures understate risk.
@@ -64,8 +65,7 @@ ORDER BY Snapshot_Date;
 ```
 
 **Result**
-
-![Year-end PAR and NPL](../images/03_year_end_table.png)
+<img width="1540" height="715" alt="03_year_end_table" src="https://github.com/user-attachments/assets/3c2cfd66-5a37-4e5e-909a-61806c968333" />
 
 **Insight:**
 - The book grew from **TZS 20.2bn to 72.4bn** (3.6 times) between December 2022 and December 2025, and from 2,743 to 10,282 loans.
