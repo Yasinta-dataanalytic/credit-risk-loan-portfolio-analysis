@@ -8,7 +8,8 @@
 
 ## Chart: default rate at MOB 12 by vintage
 
-![Default rate at MOB 12 by origination quarter](../images/04_vintage_mob12_chart.png)
+<img width="1278" height="773" alt="04_vintage_mob12_chart" src="https://github.com/user-attachments/assets/7e3cc345-d394-41e2-a5a8-ad2dbb74d3fb" />
+
 
 The four weak vintages (2023-Q3 to 2024-Q2) stand out: about 8.7%, 8.5%, 7.2% and 7.2%, against 4.3% to 6.7% for the other eight vintages shown. (The x-axis dates are BigQuery's time axis; read the bars as consecutive quarters from 2022-Q1 to 2024-Q4.)
 
@@ -35,8 +36,8 @@ JOIN `credit-risk-loan-portfolio.credit_risk.customers_clean` c
 GROUP BY vintage_quarter
 ORDER BY vintage_quarter;
 ```
+<img width="1354" height="675" alt="05_origination_mix_by_vintage" src="https://github.com/user-attachments/assets/67c7ed09-01ab-48a1-854d-f63f55616d43" />
 
-![Origination mix by vintage](../images/05_origination_mix_by_vintage.png)
 
 **Insight:**
 - **Borrower quality did not change.** Average credit score stays between 629 and 634 in every vintage, including the weak ones (633, 629, 629, 633). Share of High and Very High risk applicants is 28% to 34% throughout (30.3%, 34.4%, 33.7%, 30.5% in the weak vintages).
@@ -60,8 +61,8 @@ FROM `credit-risk-loan-portfolio.credit_risk.loan_applications_clean`
 GROUP BY application_quarter
 ORDER BY application_quarter;
 ```
+<img width="828" height="669" alt="05_approval_rate_by_quarter" src="https://github.com/user-attachments/assets/a0a487ac-9afb-445d-b989-5a4f0a5d7173" />
 
-![Approval rate by application quarter](../images/05_approval_rate_by_quarter.png)
 
 **Insight:**
 - **Approval rate fell steadily with no step change.** It dropped from 90.8% (2022-Q1) to about 70% (2024-Q4 onwards), roughly 20 percentage points over three years.
