@@ -30,8 +30,8 @@ FROM (
 GROUP BY Loan_Product
 ORDER BY default_mob12_pct DESC;
 ```
+<img width="473" height="154" alt="06_default_by_product" src="https://github.com/user-attachments/assets/1ffbf9e4-2047-4128-b0e7-6504d7a7e00c" />
 
-![Default rate by product](../images/06_default_by_product.png)
 
 **Insight:**
 - **Agriculture Loan is the riskiest product:** 12.34% overall, and 17.07% in the weak vintages against 9.43% in the others (**+7.6 pp**).
@@ -70,8 +70,9 @@ JOIN `credit-risk-loan-portfolio.credit_risk.customers_clean` c
 GROUP BY c.Residential_Region
 ORDER BY default_mob12_pct DESC;
 ```
+<img width="589" height="223" alt="06_default_by_region" src="https://github.com/user-attachments/assets/8a9c5d36-e465-48b6-a7ef-a7551f4e7e61" />
 
-![Default rate by region](../images/06_default_by_region.png)
+
 
 **Insight:**
 - **Regional spread is wide:** from 5.16% (Dodoma) to 9.40% (Tanga).
@@ -117,7 +118,8 @@ GROUP BY credit_score_band
 ORDER BY credit_score_band;
 ```
 
-![Default rate by credit score band](../images/06_default_by_credit_score.png)
+<img width="424" height="129" alt="06_default_by_credit_score" src="https://github.com/user-attachments/assets/9a191c45-af6f-4800-a011-c431709f3fef" />
+
 
 **Insight:**
 - **Credit score ranks risk correctly:** 14.12% (below 550), 8.56%, 6.35%, 3.44%, and 2.24% (700+). The lowest band defaults about 6 times as often as the highest.
@@ -154,8 +156,8 @@ JOIN `credit-risk-loan-portfolio.credit_risk.customers_clean` c
 GROUP BY c.Employment_Status
 ORDER BY default_mob12_pct DESC;
 ```
+<img width="535" height="272" alt="06_default_by_employment" src="https://github.com/user-attachments/assets/63a3a21d-1dbd-4085-93e6-a8647bf0b1c4" />
 
-![Default rate by employment status](../images/06_default_by_employment.png)
 
 **Insight:**
 - **Income stability drives risk.** Permanent Employees default at 2.61%, Contract Employees at 6.27%, Business Owners at 6.39%, Self-Employed at 9.31% and **Farmers at 12.32%**.
