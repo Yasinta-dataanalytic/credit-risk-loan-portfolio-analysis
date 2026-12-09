@@ -38,8 +38,8 @@ WHERE l.Default_Date <= DATE '2024-06-30'
 GROUP BY l.Collateral_Type
 ORDER BY lgd_pct DESC;
 ```
+<img width="581" height="255" alt="08_lgd_by_collateral" src="https://github.com/user-attachments/assets/ea8cb408-fdc1-4cff-a4cf-d36d95c1072a" />
 
-![Recovery rate and LGD by collateral type](../images/08_lgd_by_collateral.png)
 
 **Insight:**
 - **Portfolio LGD is 64.7%.** The bank recovered 35.3% (TZS 778.8M of TZS 2,205.7M EAD): about TZS 65 lost for every TZS 100 that defaulted.
@@ -74,8 +74,8 @@ WHERE l.Default_Date <= DATE '2024-06-30'
 GROUP BY r.Recovery_Method
 ORDER BY net_tzs_m DESC;
 ```
+<img width="547" height="153" alt="08_recoveries_by_method" src="https://github.com/user-attachments/assets/916de232-ee86-4f82-aa68-c230a159013b" />
 
-![Recoveries by collection method](../images/08_recoveries_by_method.png)
 
 The screenshot is cut off after `cost_pct_of_gross`; net recovery = gross - cost, and the share is net divided by the total of TZS 778.8M.
 
