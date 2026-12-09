@@ -35,8 +35,8 @@ ORDER BY CASE bucket_from
   WHEN 'Current' THEN 1 WHEN '1-29' THEN 2 WHEN '30-59' THEN 3
   WHEN '60-89' THEN 4 ELSE 5 END;
 ```
+<img width="520" height="127" alt="07_roll_rate_matrix" src="https://github.com/user-attachments/assets/e59e895d-175c-44db-9620-65d161815f8e" />
 
-![Roll-rate matrix](../images/07_roll_rate_matrix.png)
 
 **Insight:**
 - **Current loans are stable:** 97.5% stay Current; 2.4% roll to 1-29, and none jump straight to 60-89 or 90+.
@@ -89,8 +89,8 @@ FROM g
 GROUP BY vintage_group
 ORDER BY vintage_group DESC;
 ```
+<img width="463" height="122" alt="07_roll_rate_by_vintage_group" src="https://github.com/user-attachments/assets/ef88bc4e-d8f1-4bca-b104-ca5d0d35375e" />
 
-![Roll rates by vintage group](../images/07_roll_rate_by_vintage_group.png)
 
 | Transition | Weak vintages | Other vintages | Difference |
 |---|---|---|---|
