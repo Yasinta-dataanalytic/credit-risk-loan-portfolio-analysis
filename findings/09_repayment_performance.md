@@ -23,10 +23,10 @@ WHERE Payment_Type = 'Scheduled'
 GROUP BY due_quarter
 ORDER BY due_quarter;
 ```
+<img width="547" height="248" alt="09_repayment_by_quarter_1" src="https://github.com/user-attachments/assets/c2a97a22-f944-495d-b905-cd0ec49dfe49" />
 
-![Repayment performance by quarter, rows 1-11](../images/09_repayment_by_quarter_1.png)
+<img width="548" height="247" alt="09_repayment_by_quarter_2" src="https://github.com/user-attachments/assets/f19ed9b6-65b1-4d2d-a120-e69a9bfd3331" />
 
-![Repayment performance by quarter, rows 6-16](../images/09_repayment_by_quarter_2.png)
 
 **Insight:**
 - **Payment behaviour is stable across the portfolio.** On-time rate stays between 92.7% and 94.5% in almost every quarter (late 2.6% to 3.5%, partial 1.1% to 1.4%, missed 1.1% to 2.0%).
@@ -67,8 +67,8 @@ FROM p
 GROUP BY Payment_Method
 ORDER BY on_time_pct DESC;
 ```
+<img width="563" height="155" alt="09_repayment_by_method" src="https://github.com/user-attachments/assets/754f2b92-ff97-4407-8c7a-722ef5bc003c" />
 
-![On-time rate by payment method](../images/09_repayment_by_method.png)
 
 **Insight:**
 - **Salary Deduction is the most reliable method:** 97.1% on time (late 1.5%) against 94.4% to 94.6% for the other four methods (late 3.5% to 3.6%), about +2.5 pp.
@@ -82,8 +82,8 @@ ORDER BY on_time_pct DESC;
 ---
 
 ## Note on missed payments
+<img width="583" height="194" alt="09_missed_payments_have_no_method" src="https://github.com/user-attachments/assets/87c1c4a3-7af4-4618-8f9f-50ec7613ad42" />
 
-![Missed payments have no payment method](../images/09_missed_payments_have_no_method.png)
 
 My first version of Query 2 also compared the missed rate by payment method, and returned 0% for every method and 100% for a `null` method (3,694 payments). This is correct behaviour: **a missed payment has no payment method**, because nothing was paid. Missed payments can therefore not be compared by method. The corrected query above compares payments actually made.
 
