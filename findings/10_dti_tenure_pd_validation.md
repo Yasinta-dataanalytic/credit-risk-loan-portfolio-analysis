@@ -23,28 +23,31 @@
 ### BigQuery results: DTI
 
 **Query 1: default rate by DTI band**
+<img width="590" height="215" alt="10_q1_dti_default" src="https://github.com/user-attachments/assets/3a9bc31f-6751-4805-bd50-633bc76fb825" />
 
-![Q1 DTI default](../images/10_q1_dti_default.png)
 
 *Twelve-month default rate rises steadily with DTI (debt-to-income ratio, monthly debt payments divided by monthly income): 3.6% for borrowers under 20%, 6.5% at 30-40%, and 9.2% at 50-55%. Affordability is clearly linked to credit risk.*
 
 **Query 2: DTI combined with credit score**
+<img width="449" height="235" alt="10_q2_dti_x_score_1" src="https://github.com/user-attachments/assets/9db4ea3a-de2d-4f46-86ff-4714b7768d04" />
 
-![Q2 DTI x score 1](../images/10_q2_dti_x_score_1.png)
 
 *Within every DTI band, a lower credit score means a higher default rate. For borrowers under 20% DTI, the default rate is 5.7% at score 500-599 but only 1.5% at 700+.*
 
-![Q2 DTI x score 2](../images/10_q2_dti_x_score_2.png)
+<img width="460" height="233" alt="10_q2_dti_x_score_2" src="https://github.com/user-attachments/assets/781ba008-16f5-42fa-bf76-ac1765aaf82c" />
+
 
 *At 40-45% DTI, borrowers with score 700+ default at 0.7%, while those at 500-599 default at 12.0%. A high DTI is manageable when the credit score is strong.*
 
-![Q2 DTI x score 3](../images/10_q2_dti_x_score_3.png)
+<img width="460" height="242" alt="10_q2_dti_x_score_3" src="https://github.com/user-attachments/assets/37f225be-7a29-4ad6-9297-627a4233dc3e" />
+
 
 *At 50-55% DTI, defaults reach 12.6% (score 500-599) and 8.4% (score 600-699) against 3.5% at 700+. The highest risk is the combination of high DTI and low score. Groups under 500 are small (9 to 55 loans per cell), so treat those rates with caution.*
 
 **Query 3: approval rate by DTI band**
 
-![Q3 approval by DTI](../images/10_q3_approval_by_dti.png)
+<img width="442" height="242" alt="10_q3_approval_by_dti" src="https://github.com/user-attachments/assets/c19217c4-5373-4db2-a304-94e45392bef7" />
+
 
 *Approval is about 85-93% up to 55% DTI, and exactly 0% from 55% upwards. This shows a hard policy cut-off at 55%. Approval does not fall smoothly: the 45-50% band (93.4%) is approved more often than 40-45% (88.8%), so DTI is not the only approval criterion.*
 
@@ -69,13 +72,14 @@
 
 **Query 4: tenure band, instalment and default risk**
 
-![Q4 tenure default](../images/10_q4_tenure_default.png)
+<img width="718" height="206" alt="10_q4_tenure_default" src="https://github.com/user-attachments/assets/94360b40-015c-4dc5-9d93-5f2e62c0a7de" />
+
 
 *Short loans carry the highest 12-month default rate (8.96% for up to 6 months, 9.88% for 7-12) and long loans the lowest (1.15% above 60 months). Instalment-to-income stays around 21-24% for most tenures, so the risk difference does not come from instalment size alone.*
 
 **Query 5: interest income vs credit loss (matured loans)**
+<img width="679" height="149" alt="10_q5_matured_economics" src="https://github.com/user-attachments/assets/d98c94d6-d0c6-4123-bb5a-8173e68e1401" />
 
-![Q5 matured economics](../images/10_q5_matured_economics.png)
 
 *For loans up to 6 months, interest collected (5.3% of principal) barely covers credit loss (5.1%), leaving almost no margin. For 25-36 months, interest is 28.6% against 3.1% loss. Short tenors look attractive on paper but earn little after credit losses. Only loans that have already matured are included, so longer tenors are under-represented.*
 
@@ -101,18 +105,18 @@
 ### BigQuery results: PD by remaining term
 
 **Query 6: PD by remaining term**
+<img width="553" height="256" alt="10_q6_pd_by_remaining_term_1" src="https://github.com/user-attachments/assets/c43edf08-bf89-44c8-82c4-7beae81528c7" />
 
-![Q6 PD by remaining term 1](../images/10_q6_pd_by_remaining_term_1.png)
 
 *Twelve-month PD (probability of default) is higher when fewer than 12 months remain for delinquent loans: for the 1-29 DPD bucket, 31.18% versus 21.18%, and for 30-59 DPD, 49.05% versus 35.89%. Delinquent loans near maturity are more likely to default, so one pooled PD mixes different horizons.*
+<img width="568" height="245" alt="10_q6_pd_by_remaining_term_2" src="https://github.com/user-attachments/assets/316c660b-e249-48b0-805d-7a7a97b1d416" />
 
-![Q6 PD by remaining term 2](../images/10_q6_pd_by_remaining_term_2.png)
 
 *For performing loans, observed PD under 12 months remaining is lower than for 12+ months (for example Personal Loan 2.97% vs 5.41%). Part of this is a horizon effect: a loan with less than 12 months left cannot default for the full 12 months. Asset Finance (587 loan-months, 0 defaults) and Home Loan (no loan-months under 12 months remaining) are too small to measure directly, so the model applies a relativity factor to the 12+ month PD.*
 
 **Query 7: book balance by remaining term**
+<img width="455" height="227" alt="10_q7_book_by_remaining_term" src="https://github.com/user-attachments/assets/d17e1eae-457e-4146-a9ed-77e8cf18b88d" />
 
-![Q7 book by remaining term](../images/10_q7_book_by_remaining_term.png)
 
 *Share of balance with under 12 months remaining varies widely: Agriculture 34.7%, Education 34.3%, Personal 25.1%, Asset Finance 3.5%, Home Loan 0%. These shares are the weights used to blend PD for the 12+ and under-12 groups when calculating expected loss.*
 
