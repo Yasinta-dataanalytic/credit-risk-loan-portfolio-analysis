@@ -79,7 +79,8 @@ Month-on-month (MoM) deltas on the KPI cards use a "previous month" measure, a t
 ### Page 1: Executive Credit Risk Dashboard
 Question answered: *How healthy is the loan book today?*
 
-![Executive Credit Risk Dashboard](screenshots/powerbi_1_executive.png)
+<img width="676" height="380" alt="dashboard_1_executive" src="https://github.com/user-attachments/assets/c606941a-10d0-441d-b75f-cf62cec91d38" />
+
 
 - NPL ratio is 4.21% (TZS 3.05 Bn of 72.5 Bn), down 0.08 pp month on month.
 - NPL rose as the portfolio matured and has stabilised around 4.2% to 4.6% since 2025.
@@ -89,7 +90,7 @@ Question answered: *How healthy is the loan book today?*
 ### Page 2: Loan Portfolio Performance
 Question answered: *Where is the money lent, and how fast is it growing?*
 
-![Loan Portfolio Performance](screenshots/powerbi_2_portfolio.png)
+<img width="676" height="373" alt="dashboard_2_portfolio" src="https://github.com/user-attachments/assets/ade4c07d-13fc-4e3c-8ce1-96b860fa3092" />
 
 - Home Loan, Asset Finance and Salary-Backed Loan hold 67% of the TZS 72.5 Bn balance.
 - Dar es Salaam alone holds 27% of the balance.
@@ -99,7 +100,8 @@ Question answered: *Where is the money lent, and how fast is it growing?*
 ### Page 3: Vintage and Cohort Analysis
 Question answered: *Do loans from different origination years perform differently at the same age?*
 
-![Vintage and Cohort Analysis](screenshots/powerbi_3_vintage.png)
+<img width="671" height="373" alt="dashboard_3_vintage" src="https://github.com/user-attachments/assets/bc01cf6a-151d-41a6-b2d0-657c93b93230" />
+
 
 - At the same age (13-24 months), the 2023 vintage has the highest NPL at 8.0%, against 6.0% for 2022 and 6.9% for 2024.
 - Every vintage peaks at around 7-10% NPL between months 20 and 26, then falls as defaulted loans leave the book through write-off.
@@ -109,7 +111,8 @@ Question answered: *Do loans from different origination years perform differentl
 ### Page 4: Repayment and Delinquency Analysis
 Question answered: *How much is overdue, and how much do we get back?*
 
-![Repayment and Delinquency Analysis](screenshots/powerbi_4_delinquency.png)
+<img width="670" height="371" alt="dashboard_4_delinquency" src="https://github.com/user-attachments/assets/1ebc214d-d793-46a3-90ce-ea56ab268f55" />
+
 
 - 917 loans (TZS 3.9 Bn) are 30+ days past due; about 80% of that balance is already 90+ days past due.
 - Agriculture (12.9%), Personal (12.4%) and SME Working Capital (11.6%) have the highest PAR30, against 1.4% for Home Loans.
@@ -119,7 +122,8 @@ Question answered: *How much is overdue, and how much do we get back?*
 ### Page 5: Risk Segmentation
 Question answered: *Which segments drive the risk?*
 
-![Risk Segmentation](screenshots/powerbi_5_segmentation.png)
+<img width="678" height="369" alt="dashboard_5_segmentation" src="https://github.com/user-attachments/assets/ce524692-ed7d-4ad8-9901-b00d54520dfb" />
+
 
 - Borrowers scoring under 500 have an NPL ratio of 14.7%, about 3.5 times the portfolio average of 4.21%.
 - Education Loans (67%) and Asset Finance (35%) in the under-500 band are the worst segments, though these groups may be small.
