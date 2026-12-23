@@ -6,6 +6,9 @@ End-to-end analysis of a **synthetic** Tanzanian commercial-bank loan book (TZS,
 
 <img width="676" height="380" alt="dashboard_1_executive" src="https://github.com/user-attachments/assets/2faa08c4-d351-40d6-83a2-8f657e89e792" />
 
+<img width="960" height="531" alt="dashboard_demo" src="https://github.com/user-attachments/assets/fc0821e3-2da9-44d5-abe3-ee380cc2ba6f" />
+
+
 
 ## Business questions
 
